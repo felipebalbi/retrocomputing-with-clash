@@ -1,0 +1,10 @@
+cradle:
+  stack:
+  - path: "src"
+    component: "controlling-many-leds:lib"
+  - path: "bin/Clash.hs"
+    component: "controlling-many-leds:exe:clash"
+  - path: "bin/Clashi.hs"
+    component: "controlling-many-leds:exe:clashi"
+  - path: "tests"
+    component: "controlling-many-leds:test:test-library"
